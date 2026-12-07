@@ -1,7 +1,9 @@
 import re
 import requests
+from io import BytesIO
+from pypdf import PdfReader
 from bs4 import BeautifulSoup
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 SITE = "https://www.edu.ro/"
 
@@ -11,6 +13,7 @@ def cauta_ordine():
     soup = BeautifulSoup(r.content, "lxml")
 
     pagini = set()
+    documente = set()
     ordine = set()
 
     for a in soup.find_all("a", href=True):
@@ -28,14 +31,50 @@ def cauta_ordine():
 
         for a in soup.find_all("a", href=True):
             link = urljoin(pagina, a["href"])
-            nume = link.lower()
+            adresa = urlparse(link)
 
             if (
-                ".pdf" in nume
-                and "ordin" in nume
-                and "structur" in nume
+                adresa.scheme == "https"
+                and adresa.hostname in ("edu.ro", "www.edu.ro")
+                and adresa.path.lower().endswith(".pdf")
             ):
-                ordine.add(link)
+                documente.add(link)
+
+    for url in sorted(documente):
+        try:
+            r = requests.get(url, timeout=60)
+            r.raise_for_status()
+
+            if not r.content.startswith(b"%PDF-"):
+                continue
+
+            reader = PdfReader(BytesIO(r.content))
+
+            text = " ".join(
+                p.extract_text() or ""
+                for p in reader.pages
+            )
+
+            text = re.sub(r"\s+", " ", text)
+
+            if "MONITORUL OFICIAL AL ROMÂNIEI" not in text:
+                continue
+
+            ani = re.findall(
+                r"privind structura anului școlar\s+"
+                r"(20\d{2})\s*[-–—]\s*(20\d{2})",
+                text,
+                re.IGNORECASE
+            )
+
+            for primul, ultimul in ani:
+                an = int(primul)
+
+                if int(ultimul) == an + 1:
+                    ordine.add((an, url))
+
+        except Exception as e:
+            print("Document indisponibil:", url, e)
 
     return sorted(ordine)
 
@@ -44,7 +83,7 @@ if __name__ == "__main__":
 
     print("\n=== ORDINE IDENTIFICATE ===")
 
-    for ordin in ordine:
-        print(ordin)
+    for an, url in ordine:
+        print(f"{an}-{an+1}: {url}")
 
     print("\nTotal documente:", len(ordine))

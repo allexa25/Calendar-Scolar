@@ -9,14 +9,7 @@ from pathlib import Path
 from actualizare import cauta_ordine
 from parser_calendar import extrage_calendar
 
-ordine = cauta_ordine()
-
-candidati = []
-
-for url in ordine:
-    ani = re.search(r"(20\d{2})[_-](20\d{2})", url)
-    if ani:
-        candidati.append((int(ani.group(1)), url))
+candidati = cauta_ordine()
 
 if not candidati:
     raise RuntimeError("Niciun ordin identificat.")
