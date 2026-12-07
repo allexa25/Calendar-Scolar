@@ -1,0 +1,13 @@
+{
+    "versiune_schema": 1,
+    "an_curent": "2026-2027",
+    "ultimul_disponibil": "2026-2027",
+    "ani_disponibili": [
+        {
+            "an_scolar": "2026-2027",
+            "fisier": "calendar_2026_2027.json",
+            "ordin": "3.194",
+            "sha256": "788cd37d2eca8b629db3d92ecf0382e9e680f8f92de455e338b91bf5892d14f9"
+        }
+    ]
+}

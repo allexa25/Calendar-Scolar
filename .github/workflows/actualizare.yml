@@ -30,7 +30,9 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Actualizare si validare
-        run: python actualizare_sigura.py
+        run: |
+          python actualizare_sigura.py
+          python index_calendar.py
 
       - name: Publicare calendar
         run: |
