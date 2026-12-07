@@ -18,7 +18,14 @@ def verifica_ordin(cale, an):
     ):
         raise ValueError("Anul școlar nu corespunde.")
 
-    ordin = re.search(r"Nr\.\s*([\d.]+)\s*\.", text)
+    titlu = re.search(
+        rf"privind structura anului școlar\s+{an}\s*[-–]\s*{an+1}",
+        text, re.IGNORECASE
+    )
+
+    text = text[titlu.start():]
+
+    ordin = re.search(r"București,.*?Nr\.\s*(\d+(?:\.\d+)*)\s*\.", text)
 
     if not ordin:
         raise ValueError("Numărul ordinului nu a fost identificat.")

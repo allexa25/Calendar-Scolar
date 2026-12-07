@@ -1,0 +1,78 @@
+{
+    "versiune_schema": 1,
+    "module": [
+        {
+            "numar": 1,
+            "inceput": "2025-09-08",
+            "sfarsit": "2025-10-24"
+        },
+        {
+            "numar": 2,
+            "inceput": "2025-11-03",
+            "sfarsit": "2025-12-19"
+        },
+        {
+            "numar": 3,
+            "inceput": "2026-01-08",
+            "sfarsit_optiuni": [
+                "2026-02-06",
+                "2026-02-13",
+                "2026-02-20"
+            ]
+        },
+        {
+            "numar": 4,
+            "inceput_optiuni": [
+                "2026-02-16",
+                "2026-02-23",
+                "2026-03-02"
+            ],
+            "sfarsit": "2026-04-03"
+        },
+        {
+            "numar": 5,
+            "inceput": "2026-04-15",
+            "sfarsit": "2026-06-19"
+        }
+    ],
+    "vacante": [
+        {
+            "numar": 1,
+            "inceput": "2025-10-25",
+            "sfarsit": "2025-11-02"
+        },
+        {
+            "numar": 2,
+            "inceput": "2025-12-20",
+            "sfarsit": "2026-01-07"
+        },
+        {
+            "numar": 4,
+            "inceput": "2026-04-04",
+            "sfarsit": "2026-04-14"
+        },
+        {
+            "numar": 5,
+            "inceput": "2026-06-20",
+            "sfarsit": "2026-09-06"
+        }
+    ],
+    "vacanta_mobila": [
+        {
+            "inceput": "2026-02-09",
+            "sfarsit": "2026-02-15"
+        },
+        {
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22"
+        },
+        {
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01"
+        }
+    ],
+    "an_scolar": "2025-2026",
+    "ordin": "3.463",
+    "sursa": "https://www.edu.ro/sites/default/files/_fi%C8%99iere/Legislatie/2025/OMEC_3463_2025.pdf",
+    "sha256": "664a08729a4109c7b73ee54b28a3011feeafde959a76d25cd46d03d90a8ec5aa"
+}

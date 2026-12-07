@@ -12,7 +12,7 @@ LUNI = {
 }
 
 def extrage_date(text):
-    model = r"\b(\d{1,2})\s+(" + "|".join(LUNI) + r")\s+(\d{4})\b"
+    model = r"\b(\d{1,2})\s+(" + "|".join(LUNI) + r"),?\s+(\d{4})\b"
     return [
         date(int(an), LUNI[luna], int(zi))
         for zi, luna, an in re.findall(model, text.lower())

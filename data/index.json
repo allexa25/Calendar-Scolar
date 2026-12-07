@@ -4,6 +4,12 @@
     "ultimul_disponibil": "2026-2027",
     "ani_disponibili": [
         {
+            "an_scolar": "2025-2026",
+            "fisier": "calendar_2025_2026.json",
+            "ordin": "3.463",
+            "sha256": "664a08729a4109c7b73ee54b28a3011feeafde959a76d25cd46d03d90a8ec5aa"
+        },
+        {
             "an_scolar": "2026-2027",
             "fisier": "calendar_2026_2027.json",
             "ordin": "3.194",

@@ -9,6 +9,17 @@ def extrage_calendar(cale_pdf):
     )
     text = re.sub(r"\s+", " ", text)
 
+    text = re.sub(
+        r"Ministrul educației și cercetării,\s*"
+        r"[^,]{1,80}\s+București,\s*"
+        r"\d{1,2}\s+\w+\s+\d{4}\.\s*"
+        r"Nr\.\s*\d+(?:\.\d+)*\.",
+        " ",
+        text,
+        flags=re.IGNORECASE
+    )
+
+
     articol = re.search(
         r"Art\.\s*2\.\s*.*?(?=Art\.\s*3\.)",
         text, re.DOTALL

@@ -118,7 +118,10 @@ for intrare in index["ani_disponibili"]:
         j["acceptat"] for j in finale.values()
     )
 
-    if total > 0:
+    if destinatie.exists() and finale == existente:
+        print("Date neschimbate. Fisierul ramane intact.")
+        print("Disponibile:", total, "/ 42")
+    elif total > 0:
         temporar = destinatie.with_suffix(".tmp")
 
         temporar.write_text(
@@ -139,7 +142,7 @@ for intrare in index["ani_disponibili"]:
     print("\nDistributie:")
 
     for start, n in sorted(Counter(
-        j["inceput"] for j in acceptate.values()
+        j["inceput"] for j in finale.values() if j["acceptat"]
     ).items()):
         print(start, ":", n)
 

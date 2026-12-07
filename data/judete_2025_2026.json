@@ -1,0 +1,468 @@
+{
+    "versiune_schema": 1,
+    "an_scolar": "2025-2026",
+    "judete": {
+        "AB": {
+            "nume": "Alba",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "AR": {
+            "nume": "Arad",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "AG": {
+            "nume": "Argeș",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "BC": {
+            "nume": "Bacău",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "BH": {
+            "nume": "Bihor",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "BN": {
+            "nume": "Bistrița-Năsăud",
+            "inceput": "2026-02-09",
+            "sfarsit": "2026-02-15",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "BT": {
+            "nume": "Botoșani",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "BR": {
+            "nume": "Brăila",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "BV": {
+            "nume": "Brașov",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "B": {
+            "nume": "București",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "BZ": {
+            "nume": "Buzău",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "CL": {
+            "nume": "Călărași",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "CS": {
+            "nume": "Caraș-Severin",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "CJ": {
+            "nume": "Cluj",
+            "inceput": "2026-02-09",
+            "sfarsit": "2026-02-15",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "CT": {
+            "nume": "Constanța",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "CV": {
+            "nume": "Covasna",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "DB": {
+            "nume": "Dâmbovița",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "DJ": {
+            "nume": "Dolj",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "GL": {
+            "nume": "Galați",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "GR": {
+            "nume": "Giurgiu",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "GJ": {
+            "nume": "Gorj",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "HR": {
+            "nume": "Harghita",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "HD": {
+            "nume": "Hunedoara",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "IL": {
+            "nume": "Ialomița",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "IS": {
+            "nume": "Iași",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "IF": {
+            "nume": "Ilfov",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "MM": {
+            "nume": "Maramureș",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "MH": {
+            "nume": "Mehedinți",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "MS": {
+            "nume": "Mureș",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "NT": {
+            "nume": "Neamț",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "OT": {
+            "nume": "Olt",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "PH": {
+            "nume": "Prahova",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "SJ": {
+            "nume": "Sălaj",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "SM": {
+            "nume": "Satu Mare",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "SB": {
+            "nume": "Sibiu",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "SV": {
+            "nume": "Suceava",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "TR": {
+            "nume": "Teleorman",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "TM": {
+            "nume": "Timiș",
+            "inceput": "2026-02-09",
+            "sfarsit": "2026-02-15",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "TL": {
+            "nume": "Tulcea",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "VL": {
+            "nume": "Vâlcea",
+            "inceput": "2026-02-16",
+            "sfarsit": "2026-02-22",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "VS": {
+            "nume": "Vaslui",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        },
+        "VN": {
+            "nume": "Vrancea",
+            "inceput": "2026-02-23",
+            "sfarsit": "2026-03-01",
+            "acceptat": true,
+            "confirmat": true,
+            "verificare": "sursa_oficiala",
+            "surse": [
+                "https://isj.educv.ro/sites/default/files/Programarea%20pe%20jude%C8%9Be%20a%20vacan%C8%9Bei%20din%20februarie%202026.pdf"
+            ]
+        }
+    }
+}
