@@ -33,6 +33,7 @@ jobs:
         run: |
           python actualizare_sigura.py
           python index_calendar.py
+          python actualizare_judete.py
 
       - name: Publicare calendar
         run: |

@@ -1,0 +1,499 @@
+{
+    "versiune_schema": 1,
+    "an_scolar": "2026-2027",
+    "judete": {
+        "AB": {
+            "nume": "Alba",
+            "inceput": "2027-03-01",
+            "sfarsit": "2027-03-07",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "AR": {
+            "nume": "Arad",
+            "inceput": "2027-03-01",
+            "sfarsit": "2027-03-07",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "AG": {
+            "nume": "Argeș",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "BC": {
+            "nume": "Bacău",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "BH": {
+            "nume": "Bihor",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "BN": {
+            "nume": "Bistrița-Năsăud",
+            "inceput": "2027-02-15",
+            "sfarsit": "2027-02-21",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "BT": {
+            "nume": "Botoșani",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "BR": {
+            "nume": "Brăila",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "BV": {
+            "nume": "Brașov",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "B": {
+            "nume": "București",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "BZ": {
+            "nume": "Buzău",
+            "inceput": "2027-03-01",
+            "sfarsit": "2027-03-07",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "CL": {
+            "nume": "Călărași",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "CS": {
+            "nume": "Caraș-Severin",
+            "inceput": "2027-03-01",
+            "sfarsit": "2027-03-07",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "CJ": {
+            "nume": "Cluj",
+            "inceput": "2027-02-15",
+            "sfarsit": "2027-02-21",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "CT": {
+            "nume": "Constanța",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "CV": {
+            "nume": "Covasna",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "DB": {
+            "nume": "Dâmbovița",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "DJ": {
+            "nume": "Dolj",
+            "inceput": "2027-02-15",
+            "sfarsit": "2027-02-21",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "GL": {
+            "nume": "Galați",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "GR": {
+            "nume": "Giurgiu",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "GJ": {
+            "nume": "Gorj",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "acceptare_provizorie",
+            "surse": [
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "HR": {
+            "nume": "Harghita",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "acceptare_provizorie",
+            "surse": [
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "HD": {
+            "nume": "Hunedoara",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": true,
+            "acceptat": true,
+            "sursa": "https://www.isj.hd.edu.ro/images/Calendar-an-scolar-2026-2027-Hunedoara.jpeg",
+            "verificare": "publicat_de_inspectorat"
+        },
+        "IL": {
+            "nume": "Ialomița",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": true,
+            "acceptat": true,
+            "sursa": "https://isjialomita.ro/files/inf_publice/Programare%20vacanta%20scolara%20februarie%202026-2027.pdf",
+            "verificare": "publicat_de_inspectorat"
+        },
+        "IS": {
+            "nume": "Iași",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "IF": {
+            "nume": "Ilfov",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "MM": {
+            "nume": "Maramureș",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "MH": {
+            "nume": "Mehedinți",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "MS": {
+            "nume": "Mureș",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "NT": {
+            "nume": "Neamț",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "OT": {
+            "nume": "Olt",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "PH": {
+            "nume": "Prahova",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "SJ": {
+            "nume": "Sălaj",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "SM": {
+            "nume": "Satu Mare",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "SB": {
+            "nume": "Sibiu",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "SV": {
+            "nume": "Suceava",
+            "inceput": "2027-02-15",
+            "sfarsit": "2027-02-21",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "TR": {
+            "nume": "Teleorman",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "TM": {
+            "nume": "Timiș",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "TL": {
+            "nume": "Tulcea",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": true,
+            "acceptat": true,
+            "sursa": "https://isjtulcea.ro/wp-content/uploads/2026/09/Decizie-ISJ_stabilire-vacanta-februarie-2027_Structura-an-scolar-26_27.pdf",
+            "verificare": "publicat_de_inspectorat"
+        },
+        "VL": {
+            "nume": "Vâlcea",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "VS": {
+            "nume": "Vaslui",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        },
+        "VN": {
+            "nume": "Vrancea",
+            "inceput": "2027-02-22",
+            "sfarsit": "2027-02-28",
+            "confirmat": false,
+            "acceptat": true,
+            "verificare": "comparatie_doua_publicatii",
+            "surse": [
+                "https://educa.ro/calendar-scolar",
+                "https://www.teopedia.ro/calendar-scolar"
+            ]
+        }
+    }
+}
